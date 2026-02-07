@@ -211,9 +211,156 @@ Your 5-10 question survey:
 
 Identify and describe survey features:
 
-```
-write your answer here
-```
+> **1. Sample type**
+> 
+> * Cross-sectional, stratified probability sample
+> 
+> * Geographic stratification by province and selected Census Metropolitan Areas (CMAs)
+> 
+> * Two-stage design:
+> 
+> 	* Stage 1: groups of landline and cellular telephone numbers
+> 	
+> 	* Stage 2: one randomly selected individual aged 15+ per household
+> 
+> * Rejective sampling applied:
+> 
+> 	* Respondents classified as volunteers vs. non-volunteers
+> 	
+> 	* Some non-volunteers completed a shortened interview
+> 
+> **2. Sample size**
+> 
+> * Field sample: ~50,000 units
+> 
+> * Invitations sent: ~40,000
+> 
+> * Achieved responding sample: 16,149 individuals
+> 
+> **3. Target population**
+> 
+> All persons aged **15 years and older** living in **Canada’s ten provinces**
+> 
+> Excludes:
+> 
+> * Yukon, Northwest Territories, Nunavut
+> 
+> * Full-time residents of institutions (6+ months)
+> 
+> **4. Sampling frame**
+> 
+> * Combined frame of:
+> 
+> 	* Landline and cellular telephone numbers from Census and administrative sources
+> 	
+> 	* Statistics Canada Address Register (AR)
+> 
+> * Telephone numbers grouped by household address where possible
+> 
+> * Unlinked telephone numbers retained to improve coverage
+> 
+> **5. Survey mode(s)**
+> 
+> * Electronic questionnaire (EQ)
+> 
+> * Computer-assisted telephone interviewing (CATI)
+> 
+> * English and French options
+> 
+> * No proxy responses permitted
+> 
+> **6. Timeline**
+> 
+> * Collection period: **September 4 – December 28, 2018**
+> 
+> * Reference period: 12 months preceding interview date
+> 
+> * Survey cycle frequency: every 5 years
+> 
+> **7. Response rate**
+> 
+> * Overall response rate: **41.9%**
+> 
+> **8. Weights**
+> 
+> * Person-level weight (WGHT_PER)
+> 
+> * Household weight adjusted for unequal selection probabilities
+> 
+> * Adjustments applied for:
+> 
+> 	* Rejective sampling
+> 	
+> 	* Household and person-level nonresponse
+> 	
+> 	* Stratification effects
+> 	
+> 	* Age-sex-province population totals
+> 	
+> 	* Income distribution calibration to 2017 Canadian Income Survey
+> 
+> * Bootstrap replicate weights provided for variance estimation
+> 
+> **9. Data processing**
+> 
+> * Data capture via CATI and EQ with built-in range, consistency, and flow edits
+> 
+> * Centralized processing using Social Survey Processing Environment (SSPE)
+> 
+> * Manual and automated macro- and micro-level edits
+> 
+> * Coding of open-ended responses using standard GSS and international classification systems
+> 
+> * Confidentiality checks applied before data release
+> 
+> **10. Cleaning, imputation, etc.**
+> 
+> * Identification and removal of duplicate, non-response, and out-of-scope records
+> 
+> * Deterministic corrections for inconsistent values where possible
+> 
+> * Donor imputation using a scoring function for item and partial non-response
+> 
+> * Mean imputation used when donor imputation not feasible
+> 
+> * Personal income obtained via linkage to 2017 T1FF tax data for ~81.9% of respondents
+> 
+> * Remaining income values imputed
+> 
+> * Family income similarly obtained or imputed
+> 
+> **11. Sources of error**
+> 
+> * Sampling error due to probability sampling
+> 
+> * Coverage error (households without telephone service excluded)
+> 
+> * Nonresponse error at household and individual levels
+> 
+> * Measurement error (recall error, social desirability bias)
+> 
+> * Processing and coding error
+> 
+> **12. Limitations, known biases**
+> 
+> * Exclusion of territorial residents and institutional populations
+>  
+> * Potential residual nonresponse bias despite weighting adjustments
+>  
+> * Under-coverage of populations without telephone access
+>  
+> * Possible over-reporting of volunteering and donations
+> 
+> **13. Documentation, sources**
+> 
+> Statistics Canada, General Social Survey – Giving, Volunteering and Participating (Cycle 33)
+> [https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234](https://www150.statcan.gc.ca/n1/pub/75-006-x/2021001/article/00002-eng.htm)
+> 
+> Statistics Canada, GSS Public Use Microdata File, Cycle 33
+> [https://www150.statcan.gc.ca/n1/en/catalogue/45250011](https://www150.statcan.gc.ca/n1/pub/75-006-x/2021001/article/00002-eng.htm)
+> 
+> Volunteering counts: Formal and informal contributions of Canadians in 2018
+> [https://www150.statcan.gc.ca/n1/pub/75-006-x/2021001/article/00002-eng.htm](https://www150.statcan.gc.ca/n1/pub/75-006-x/2021001/article/00002-eng.htm)
 
 ## Rubric
 
