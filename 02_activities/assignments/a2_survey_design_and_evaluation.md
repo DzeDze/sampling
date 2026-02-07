@@ -40,31 +40,172 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
-```
-write your answer here...
-```
+
+
+> The purpose of this survey is to identify the main causes of high turnover among entry and lower-level employees and recent leavers. It focuses on concrete aspects of the employee experience: pay, workload, management behaviors, growth clarity, and enablement; to pinpoint what is driving dissatisfaction. Findings will be used to prioritize specific, actionable retention improvements at the company and department levels.
+
+
 
 Describe your target population, sampling frame, sampling units, and observational units:
-```
-write your answer here...
-```
+
+
+> **Target population**
+
+> All current employees in entry- and lower-level roles, as well as employees who left the company from similar roles within the past 12 months.
+
+> **Sampling frame**
+
+> The company’s HRIS and payroll database for current employees, combined with exit records (past 12 months) containing department, tenure, and contact details.
+
+> **Sampling units**
+
+> Individual employees listed in the HR and exit databases.
+
+> **Observational units**
+> 
+> Employees who complete the survey.
+
+> ***Sampling strategy***
+> 
+> Stratified random sampling by **department** and **employment status** (current vs. recently departed). Within each stratum, employees will be randomly selected to ensure balanced representation across teams while preserving anonymity and reducing non-response bias.
+
 
 Your 5-10 question survey:
-```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
-```
+
+> **Intro shown to respondents:**
+> 
+> This survey is anonymous. Responses will be reported only in aggregate. Please do not include names or identifying details.
+> 
+> **1. Employment status**
+> 
+> 	Which best describes you?
+> 	
+> * 	Currently employed in an entry or lower-level role
+> 
+> * 	Left the company within the last 12 months from an entry or lower-level role
+> 
+> * 	Neither (end survey)
+> 
+> **2. Department**
+> 
+> 	Which department are/were you primarily part of?
+> 	
+> * 	Dropdown list of departments
+> 
+> * 	Other / Prefer not to say
+> 
+> **3. Tenure in role**
+> 
+> 	How long have you been (or were you) in your most recent role at the company?
+> 	
+> * 	Less than 3 months
+> 
+> * 	3–6 months
+> 
+> * 	6–12 months
+> 
+> * 	1–2 years
+> 
+> * 	More than 2 years
+> 
+> * 	Prefer not to answer
+> 
+> **4. Overall job satisfaction**
+> 
+> 	Thinking about the last 3 months, how satisfied were you with your job overall?
+> 	
+> * 	1 = Very dissatisfied (actively unhappy most days)
+> 
+> * 	2 = Dissatisfied
+> 
+> * 	3 = Neither satisfied nor dissatisfied
+> 
+> * 	4 = Satisfied
+> 
+> * 	5 = Very satisfied (consistently positive experience)
+> 
+> **5. Workload sustainability**
+> 
+> 	In a typical month, how often was your workload manageable within normal working hours?
+> 	
+> * 	Never
+> 
+> * 	Rarely (less than 25% of the time)
+> 
+> * 	Sometimes (about half the time)
+> 
+> * 	Often (more than 75% of the time)
+> 
+> * 	Always
+> 
+> **6. Manager support**
+> 
+> 	How often did your direct manager provide clear priorities, guidance, or support when you needed it?
+> 	
+> * 	Never
+> 
+> * 	Rarely
+> 	
+> * 	Sometimes
+> 	
+> * 	Often
+> 
+> * 	Always
+> 
+> **7. Career growth clarity**
+> 
+> 	How clear are/were the expectations and steps for advancing or moving internally at the company?
+> 	
+> * 	Not clear at all (no visibility on paths or criteria)
+> 
+> * 	Slightly clear
+> 
+> * 	Moderately clear
+> 
+> * 	Mostly clear
+> 
+> * 	Very clear (well-defined and communicated)
+> 
+> **8. Turnover risk / retention intent**
+> 
+> 	On a scale from 0 to 10, which best reflects your situation in the past month?
+> 	
+> * 	0 = Actively looking or would accept almost any reasonable external offer
+> 
+> * 	5 = Unsure / could go either way
+> 
+> * 	10 = Very committed; not considering leaving at all
+> 
+> **9. Primary driver (single choice)**
+> 
+> 	Which ONE factor most influenced your decision to leave or think about leaving?
+> 	
+> * 	Compensation or benefits
+> 	
+> * 	Workload or work-life balance
+> 	
+> * 	Manager or leadership issues
+> 
+> * 	Limited career growth or advancement
+> 	
+> * 	Team culture or psychological safety
+> 	
+> * 	Role clarity or job fit
+> 	
+> * 	Training, onboarding, or tools
+> 	
+> * 	Flexibility, commute, or remote policy
+> 	
+> * 	Personal reasons
+> 
+> * 	Other (please specify)
+> 
+> **10. Action**
+> 
+> 	What is the single most important change the company could make that would most improve employee satisfaction and retention in roles like yours?
 
 ## Part B - Survey Evaluation:
 
